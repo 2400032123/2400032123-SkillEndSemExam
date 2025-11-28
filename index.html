@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance App</title>
+</head>
+
+<body>
+
+<h2>Manage Attendance</h2>
+
+<table border="1" id="table" cellpadding="10">
+    <tr>
+        <th>Name</th>
+        <th>Status</th>
+        <th>Actions</th>
+    </tr>
+
+    <tr>
+        <td>Ram</td>
+        <td id="status1">-</td>
+        <td>
+            <button onclick="markPresent(1)">Present</button>
+            <button onclick="markAbsent(1)">Absent</button>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Sam</td>
+        <td id="status2">-</td>
+        <td>
+            <button onclick="markPresent(2)">Present</button>
+            <button onclick="markAbsent(2)">Absent</button>
+        </td>
+    </tr>
+
+</table>
+
+<script>
+    function markPresent(id) {
+        document.getElementById("status" + id).innerText = "Present";
+    }
+
+    function markAbsent(id) {
+        document.getElementById("status" + id).innerText = "Absent";
+    }
+</script>
+
+</body>
+</html>
